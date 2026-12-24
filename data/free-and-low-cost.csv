@@ -1,0 +1,683 @@
+field,journal,publisher,fee_usd,citations_per_paper,weeks_to_publication,page
+Medicine,Food & Medicine Homology,Tsinghua University Press,0,15.8,9,https://labweave.co/journals/fields/medicine
+Medicine,Journal of Biomedical Science,BMC,0,15.2,14,https://labweave.co/journals/fields/medicine
+Medicine,Military Medical Research,KeAi Communications Co.,0,11.3,28,https://labweave.co/journals/fields/medicine
+Medicine,Journal of Sport and Health Science,Elsevier,0,10.8,22,https://labweave.co/journals/fields/medicine
+Medicine,Preventing Chronic Disease,Centers for Disease Control and Prevention,0,8.4,22,https://labweave.co/journals/fields/medicine
+Medicine,Eurosurveillance,European Centre for Disease Prevention and Control,0,8.1,30,https://labweave.co/journals/fields/medicine
+Medicine,Medical Review,De Gruyter,0,7.1,12,https://labweave.co/journals/fields/medicine
+Medicine,Emerging Infectious Diseases,Centers for Disease Control and Prevention,0,6.2,8,https://labweave.co/journals/fields/medicine
+Medicine,Journal of Obesity & Metabolic Syndrome,Korean Society for the Study of Obesity,0,5.9,23,https://labweave.co/journals/fields/medicine
+Medicine,Journal of Stroke,Korean Stroke Society,0,5.3,12,https://labweave.co/journals/fields/medicine
+Medicine,Journal of Law and the Biosciences,Oxford University Press,0,5.3,13,https://labweave.co/journals/fields/medicine
+Medicine,Clinical Hypertension,XMLink,0,5,6,https://labweave.co/journals/fields/medicine
+Medicine,Global Health: Science and Practice Journal,Johns Hopkins University,0,4.7,22,https://labweave.co/journals/fields/medicine
+Medicine,Journal of Educational Evaluation for Health Professions,Korea Health Personnel Licensing Examination Institute,0,4.6,5,https://labweave.co/journals/fields/medicine
+Medicine,Laboratory Animal Research,BMC,0,4.3,8,https://labweave.co/journals/fields/medicine
+Medicine,Biochemia Medica,Croatian Society for Medical Biochemistry and Laboratory Medicine,0,4.1,10,https://labweave.co/journals/fields/medicine
+Medicine,Turkish Journal of Emergency Medicine,Wolters Kluwer Medknow Publications,0,4.1,24,https://labweave.co/journals/fields/medicine
+Medicine,Bulletin of the World Health Organization,The World Health Organization,0,3.9,32,https://labweave.co/journals/fields/medicine
+Medicine,Journal of Lipid and Atherosclerosis,The Korean Society of Lipid and Atherosclerosis,0,3.9,12,https://labweave.co/journals/fields/medicine
+Medicine,Pharmacological Research - Modern Chinese Medicine,Elsevier,0,3.8,11,https://labweave.co/journals/fields/medicine
+Medicine,Pathogens and Immunity,Case Western Reserve University,0,3.6,10,https://labweave.co/journals/fields/medicine
+Medicine,Journal of Traditional and Complementary Medicine,Elsevier,0,3.6,12,https://labweave.co/journals/fields/medicine
+Medicine,International Brazilian Journal of Urology,Sociedade Brasileira de Urologia,0,3.3,28,https://labweave.co/journals/fields/medicine
+Medicine,Perspectives in Clinical Research,Wolters Kluwer Medknow Publications,0,3.2,26,https://labweave.co/journals/fields/medicine
+Medicine,Health Promotion Perspectives,Tabriz University of Medical Sciences,0,3.2,13,https://labweave.co/journals/fields/medicine
+Medicine,Sports Medicine and Health Science,KeAi Communications Co.,0,3.2,8,https://labweave.co/journals/fields/medicine
+Medicine,The Korean Journal of Pain,The Korean Pain Society,0,3.1,16,https://labweave.co/journals/fields/medicine
+Medicine,Investigative and Clinical Urology,Korean Urological Association,0,3,4,https://labweave.co/journals/fields/medicine
+Medicine,Brain Circulation,Wolters Kluwer Medknow Publications,0,2.9,26,https://labweave.co/journals/fields/medicine
+Medicine,Acute and Critical Care,Korean Society of Critical Care Medicine,0,2.9,12,https://labweave.co/journals/fields/medicine
+Medicine,Health Technology Assessment,NIHR Journals Library,0,2.8,53,https://labweave.co/journals/fields/medicine
+Medicine,Canada Communicable Disease Report,Public Health Agency of Canada,0,2.8,17,https://labweave.co/journals/fields/medicine
+Medicine,Australian Prescriber,Therapeutic Guidelines,0,2.8,36,https://labweave.co/journals/fields/medicine
+Medicine,Medical Principles and Practice,Karger Publishers,0,2.8,25,https://labweave.co/journals/fields/medicine
+Medicine,Osong Public Health and Research Perspectives,Korea Disease Control and Prevention Agency,0,2.7,16,https://labweave.co/journals/fields/medicine
+Medicine,Pulmonology,Taylor & Francis Group,0,2.7,8,https://labweave.co/journals/fields/medicine
+Medicine,The Permanente Journal,The Permanente Federation,0,2.7,24,https://labweave.co/journals/fields/medicine
+Medicine,Intestinal Research,Korean Association for the Study of Intestinal Diseases,0,2.6,38,https://labweave.co/journals/fields/medicine
+Medicine,Journal of Rheumatic Diseases,Korean College of Rheumatology,0,2.6,12,https://labweave.co/journals/fields/medicine
+Medicine,Journal of Caring Sciences,Tabriz University of Medical Sciences,0,2.6,12,https://labweave.co/journals/fields/medicine
+Medicine,Neurospine,Korean Spinal Neurosurgery Society,400,5.2,10,https://labweave.co/journals/fields/medicine
+Medicine,Research Ethics Review,SAGE Publishing,500,3.9,15,https://labweave.co/journals/fields/medicine
+Medicine,Diabetes & Metabolism Journal,Korean Diabetes Association,500,7.4,52,https://labweave.co/journals/fields/medicine
+Medicine,Frontiers in Bioscience-Elite,IMR Press,500,6,25,https://labweave.co/journals/fields/medicine
+Medicine,Engineered Regeneration,KeAi Communications Co.,700,4.7,7,https://labweave.co/journals/fields/medicine
+Medicine,Liver Research,KeAi Communications Co.,800,4.6,13,https://labweave.co/journals/fields/medicine
+Medicine,Biomedical Technology,KeAi Communications Co.,840,7.7,10,https://labweave.co/journals/fields/medicine
+Medicine,The World Journal of Men's Health,Korean Society for Sexual Medicine and Andrology,1000,3.9,6,https://labweave.co/journals/fields/medicine
+Medicine,"Journal of Medicine, Surgery, and Public Health",Elsevier,1000,28.2,11,https://labweave.co/journals/fields/medicine
+Medicine,Chinese Herbal Medicines,Elsevier,1200,4.1,40,https://labweave.co/journals/fields/medicine
+Medicine,International Journal of Medical Sciences,Ivyspring International Publisher,1303,3.9,12,https://labweave.co/journals/fields/medicine
+Medicine,Perspectives on Medical Education,Ubiquity Press,1364,4.1,28,https://labweave.co/journals/fields/medicine
+Medicine,One Health Outlook,BMC,1690,4.3,18,https://labweave.co/journals/fields/medicine
+Medicine,Regenerative Biomaterials,Oxford University Press,1732,7.8,10,https://labweave.co/journals/fields/medicine
+Medicine,Journal of Physiological Anthropology,BMC,1790,4.8,17,https://labweave.co/journals/fields/medicine
+Medicine,Global Health Research and Policy,KeAi Communications Co.,1800,6.3,8,https://labweave.co/journals/fields/medicine
+Medicine,Regenerative Therapy,Elsevier,1800,5.3,12,https://labweave.co/journals/fields/medicine
+Medicine,Investigative Ophthalmology & Visual Science,The Association for Research in Vision and Ophthalmology,1850,3.9,26,https://labweave.co/journals/fields/medicine
+Medicine,Reproductive Medicine and Biology,Wiley,1850,4.1,20,https://labweave.co/journals/fields/medicine
+Medicine,Global Heart,Ubiquity Press,1852,7.7,24,https://labweave.co/journals/fields/medicine
+Medicine,European Journal of Physical and Rehabilitation Medicine,Edizioni Minerva Medica,1925,4.5,20,https://labweave.co/journals/fields/medicine
+Medicine,Asia-Pacific Journal of Ophthalmology,Elsevier,1950,5.9,21,https://labweave.co/journals/fields/medicine
+Medicine,JMIR AI,JMIR Publications,1985,6.9,18,https://labweave.co/journals/fields/medicine
+Medicine,Journal of Intensive Medicine,Elsevier,2000,4.1,40,https://labweave.co/journals/fields/medicine
+Medicine,Bioactive Materials,KeAi Communications Co.,2000,10.7,14,https://labweave.co/journals/fields/medicine
+Medicine,Exploration of Targeted Anti-tumor Therapy,Open Exploration Publishing,2000,5.9,13,https://labweave.co/journals/fields/medicine
+Medicine,Chinese Medical Journal,Wolters Kluwer,2000,5.1,17,https://labweave.co/journals/fields/medicine
+Medicine,Precision Clinical Medicine,Oxford University Press,2000,6.4,5,https://labweave.co/journals/fields/medicine
+Medicine,Clinical and Molecular Hepatology,Korean Association for the Study of the Liver,2000,7.2,10,https://labweave.co/journals/fields/medicine
+Medicine,Human Reproduction Open,Oxford University Press,2059,6,12,https://labweave.co/journals/fields/medicine
+Medicine,Cosmetics,MDPI,2081,4.4,6,https://labweave.co/journals/fields/medicine
+Medicine,Diseases,MDPI,2081,4,6,https://labweave.co/journals/fields/medicine
+Medicine,Annals of Global Health,Ubiquity Press,2108,4.2,11,https://labweave.co/journals/fields/medicine
+Medicine,Allergology International,Elsevier,2120,4.7,29,https://labweave.co/journals/fields/medicine
+Medicine,European Thyroid Journal,Bioscientifica,2139,4.6,21,https://labweave.co/journals/fields/medicine
+Medicine,IEEE Open Journal of Engineering in Medicine and Biology,IEEE,2160,4.3,10,https://labweave.co/journals/fields/medicine
+Medicine,Metabolism Open,Elsevier,2230,6.4,7,https://labweave.co/journals/fields/medicine
+Medicine,Cardiac Failure Review,Radcliffe Medical Media,2236,5,12,https://labweave.co/journals/fields/medicine
+Medicine,Frontiers in Medical Technology,Frontiers,2255,4.7,13,https://labweave.co/journals/fields/medicine
+Medicine,Oncology Reviews,Frontiers,2255,4.7,15,https://labweave.co/journals/fields/medicine
+Engineering,Opto-Electronic Science,"Editorial Office of Opto-Electronic Journals, Institute of Optics and Electronics, CAS, China",0,33.7,12,https://labweave.co/journals/fields/engineering
+Engineering,International Journal of Extreme Manufacturing,IOP Publishing,0,16.6,27,https://labweave.co/journals/fields/engineering
+Engineering,International Journal of Mining Science and Technology,Elsevier,0,14.5,40,https://labweave.co/journals/fields/engineering
+Engineering,Carbon Neutrality,Springer,0,13.5,10,https://labweave.co/journals/fields/engineering
+Engineering,Nano Research Energy,Tsinghua University Press,0,13.2,8,https://labweave.co/journals/fields/engineering
+Engineering,Petroleum Exploration and Development,KeAi Communications Co.,0,13.1,15,https://labweave.co/journals/fields/engineering
+Engineering,Satellite Navigation,SpringerOpen,0,12.4,12,https://labweave.co/journals/fields/engineering
+Engineering,Journal of Road Engineering,KeAi Communications Co.,0,12.3,17,https://labweave.co/journals/fields/engineering
+Engineering,Energy Material Advances,AAAS (Science),0,9.6,21,https://labweave.co/journals/fields/engineering
+Engineering,Materials Futures,IOP Publishing,0,9.6,19,https://labweave.co/journals/fields/engineering
+Engineering,Green Energy & Environment,KeAi Communications Co.,0,9.2,15,https://labweave.co/journals/fields/engineering
+Engineering,Underground Space,KeAi Communications Co.,0,8.4,11,https://labweave.co/journals/fields/engineering
+Engineering,Journal of Rock Mechanics and Geotechnical Engineering,Elsevier,0,8.3,9,https://labweave.co/journals/fields/engineering
+Engineering,Sustainable Structures,Sustainable Development Press Limited,0,8,10,https://labweave.co/journals/fields/engineering
+Engineering,"e-Prime: Advances in Electrical Engineering, Electronics and Energy",Elsevier,0,8,9,https://labweave.co/journals/fields/engineering
+Engineering,Facta Universitatis. Series: Mechanical Engineering,University of Niš,0,7.5,7,https://labweave.co/journals/fields/engineering
+Engineering,Journal of Modern Power Systems and Clean Energy,IEEE,0,7.1,13,https://labweave.co/journals/fields/engineering
+Engineering,Journal of Traffic and Transportation Engineering (English ed. Online),KeAi Communications Co.,0,7.1,15,https://labweave.co/journals/fields/engineering
+Engineering,Photonic Sensors,Tsinghua University Press,0,7,13,https://labweave.co/journals/fields/engineering
+Engineering,Energy and Built Environment,KeAi Communications Co.,0,6.8,14,https://labweave.co/journals/fields/engineering
+Engineering,Journal of Electrical Systems and Information Technology,SpringerOpen,0,5.6,9,https://labweave.co/journals/fields/engineering
+Engineering,Journal of Intelligent and Connected Vehicles,Tsinghua University Press,0,5.5,8,https://labweave.co/journals/fields/engineering
+Engineering,Natural Gas Industry B,KeAi Communications Co.,0,5.4,27,https://labweave.co/journals/fields/engineering
+Engineering,CES Transactions on Electrical Machines and Systems,China Electrotechnical Society,0,5.1,20,https://labweave.co/journals/fields/engineering
+Engineering,Defence Technology,KeAi Communications Co.,0,5.1,13,https://labweave.co/journals/fields/engineering
+Engineering,Petroleum Science,KeAi Communications Co.,0,4.8,13,https://labweave.co/journals/fields/engineering
+Engineering,Global Energy Interconnection,KeAi Communications Co.,0,4.8,15,https://labweave.co/journals/fields/engineering
+Engineering,Railway Engineering Science,SpringerOpen,0,4.7,15,https://labweave.co/journals/fields/engineering
+Engineering,International Journal of Lightweight Materials and Manufacture,KeAi Communications Co.,0,4.3,11,https://labweave.co/journals/fields/engineering
+Engineering,Light: Advanced Manufacturing,Light Publishing Group,0,4.3,22,https://labweave.co/journals/fields/engineering
+Engineering,Maǧallaẗ al-abḥāṯ al-handasiyyaẗ,Kuwait University,0,4.2,20,https://labweave.co/journals/fields/engineering
+Engineering,Frontiers of Optoelectronics,Higher Education Press,0,4.2,8,https://labweave.co/journals/fields/engineering
+Engineering,CSEE Journal of Power and Energy Systems,China electric power research institute,0,4,26,https://labweave.co/journals/fields/engineering
+Engineering,Next Energy,Elsevier,0,3.8,15,https://labweave.co/journals/fields/engineering
+Engineering,Journal of Engineering and Applied Science,SpringerOpen,0,3.8,9,https://labweave.co/journals/fields/engineering
+Engineering,Journal of Information Technology in Construction,International Council for Research and Innovation in Building and Construction,0,3.7,26,https://labweave.co/journals/fields/engineering
+Engineering,Chinese Journal of Electrical Engineering,Editorial office of Chinese Journal of Electrical Engineering,0,3.4,12,https://labweave.co/journals/fields/engineering
+Engineering,Energetic Materials Frontiers,KeAi Communications Co.,0,3.1,12,https://labweave.co/journals/fields/engineering
+Engineering,Space: Science & Technology,AAAS (Science),0,3.1,24,https://labweave.co/journals/fields/engineering
+Engineering,Nanotechnology and Precision Engineering,AIP Publishing,0,2.9,14,https://labweave.co/journals/fields/engineering
+Engineering,Nanotheranostics,Ivyspring International Publisher,489,6.6,12,https://labweave.co/journals/fields/engineering
+Engineering,Cleaner Chemical Engineering,Elsevier,665,8,11,https://labweave.co/journals/fields/engineering
+Engineering,Green Technologies and Sustainability,KeAi Communications Co.,800,8.2,11,https://labweave.co/journals/fields/engineering
+Engineering,Sensors International,KeAi Communications Co.,840,11.6,13,https://labweave.co/journals/fields/engineering
+Engineering,Advanced Powder Materials,KeAi Communications Co.,840,19.7,18,https://labweave.co/journals/fields/engineering
+Engineering,Sustainable Chemistry for the Environment,Elsevier,880,12.3,26,https://labweave.co/journals/fields/engineering
+Engineering,Hybrid Advances,Elsevier,930,12.4,14,https://labweave.co/journals/fields/engineering
+Engineering,Propulsion and Power Research,KeAi Communications Co.,1000,7.2,42,https://labweave.co/journals/fields/engineering
+Engineering,Journal of Bioresources and Bioproducts,KeAi Communications Co.,1000,7.3,16,https://labweave.co/journals/fields/engineering
+Engineering,eScience,KeAi Communications Co.,1000,33.8,12,https://labweave.co/journals/fields/engineering
+Engineering,BME Frontiers,AAAS (Science),1000,10.4,16,https://labweave.co/journals/fields/engineering
+Engineering,Biomass,MDPI,1156,7.8,6,https://labweave.co/journals/fields/engineering
+Engineering,Engineering,Elsevier,1300,8.9,58,https://labweave.co/journals/fields/engineering
+Engineering,Biogeotechnics,KeAi Communications Co.,1500,8.1,9,https://labweave.co/journals/fields/engineering
+Engineering,Energy Informatics,SpringerOpen,1540,7.4,5,https://labweave.co/journals/fields/engineering
+Engineering,Cleaner Energy Systems,Elsevier,1550,6.4,22,https://labweave.co/journals/fields/engineering
+Engineering,National Science Review,Oxford University Press,1904,10.5,13,https://labweave.co/journals/fields/engineering
+Engineering,Journal of Materials Research and Technology,Elsevier,1930,7.7,9,https://labweave.co/journals/fields/engineering
+Engineering,European Transport Research Review,SpringerOpen,1990,6.7,13,https://labweave.co/journals/fields/engineering
+Engineering,Micro and Nano Systems Letters,SpringerOpen,1990,8.1,13,https://labweave.co/journals/fields/engineering
+Engineering,Carbon Capture Science & Technology,Elsevier,2000,6.6,9,https://labweave.co/journals/fields/engineering
+Engineering,Chip,Elsevier,2000,6.8,24,https://labweave.co/journals/fields/engineering
+Engineering,Green Carbon,KeAi Communications Co.,2000,9.9,13,https://labweave.co/journals/fields/engineering
+Engineering,Research,AAAS (Science),2000,10.3,14,https://labweave.co/journals/fields/engineering
+Engineering,ECS Sensors Plus,IOP Publishing,2050,9.9,11,https://labweave.co/journals/fields/engineering
+Engineering,npj Materials Sustainability,Nature Portfolio,2090,23.3,15,https://labweave.co/journals/fields/engineering
+Engineering,Advanced Photonics,SPIE,2100,11,18,https://labweave.co/journals/fields/engineering
+Engineering,Nanotechnology Reviews,De Gruyter,2139,6.6,14,https://labweave.co/journals/fields/engineering
+Social Sciences,International Labour Review,Open Library of Humanities,0,17.2,30,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Canadian Journal of Educational Administration and Policy,university of saskatchewan,0,13.9,20,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Journal of Research in Innovative Teaching & Learning,Emerald Publishing,0,13.3,24,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Journal of Computer-Mediated Communication,Oxford University Press,0,8.5,15,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Internet Policy Review,Alexander von Humboldt Institute for Internet and Society,0,6,26,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Harvard Data Science Review,The MIT Press,0,5.7,17,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Harvard Kennedy School Misinformation Review,Harvard Kennedy School,0,5.4,10,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Tourism & Management Studies,"University of Algarve, ESGHT/CINTURS",0,5.1,24,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Large-scale Assessments in Education,SpringerOpen,0,4.5,13,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Online Learning,Online Learning Consortium,0,4.4,30,https://labweave.co/journals/fields/social-sciences
+Social Sciences,International Journal of Geoheritage and Parks,KeAi Communications Co.,0,4.4,15,https://labweave.co/journals/fields/social-sciences
+Social Sciences,"Revista Latinoamericana en Ciencias Sociales, Niñez y Juventud",Universidad de Manizales,0,4.3,30,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Journal of Tourism Futures,Emerald Publishing,0,3.9,34,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Campbell Systematic Reviews,SAGE Publishing,0,3.9,6,https://labweave.co/journals/fields/social-sciences
+Social Sciences,ECNU Review of Education,SAGE Publishing,0,3.9,10,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Высшее образование в России,Moscow Polytechnic University,0,3.7,16,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Digital Education Review,Universitat de Barcelona,0,3.7,20,https://labweave.co/journals/fields/social-sciences
+Social Sciences,RSF: The Russell Sage Foundation Journal of the Social Sciences,Russell Sage Foundation,0,3.6,53,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Nordic Journal of Studies in Educational Policy,Taylor & Francis Group,0,3.3,10,https://labweave.co/journals/fields/social-sciences
+Social Sciences,London Review of Education,UCL Press,0,3.2,48,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Communication and the Public,SAGE Publishing,0,3.1,12,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Education Inquiry,Taylor & Francis Group,0,2.9,30,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Demographic Research,Max Planck Institute for Demographic Research,0,2.9,28,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Cyberpsychology: Journal of Psychosocial Research on Cyberpspace,Masaryk University,0,2.7,50,https://labweave.co/journals/fields/social-sciences
+Social Sciences,European Societies,The MIT Press,0,2.7,24,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Advances in Physiology Education,The American Physiological Society,0,2.6,29,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Journal for Labour Market Research,SpringerOpen,0,2.6,15,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Apunts: Educación Física y Deportes,Institut Nacional d´Educació Física de Catalunya (INEFC),0,2.5,28,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Global Media and China,SAGE Publishing,0,2.4,15,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Revista Electrónica Interuniversitaria de Formación del Profesorado,Asociación Universitaria de Formación del Profesorado,0,2.3,20,https://labweave.co/journals/fields/social-sciences
+Social Sciences,IAFOR Journal of Education,The International Academic Forum,0,2.2,4,https://labweave.co/journals/fields/social-sciences
+Social Sciences,JCOM: Journal of Science Communication,Sissa Medialab,0,2.2,16,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Educación XX1,Universidad Nacional de Educación a Distancia (UNED),0,2.2,45,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Sakarya University Journal of Education,Sakarya University,0,2.1,16,https://labweave.co/journals/fields/social-sciences
+Social Sciences,"tripleC: Communication, Capitalism & Critique",Paderborn University: Media Systems and Media Organisation Research Group,0,2.1,16,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Arab Studies Quarterly,Pluto Journals,0,2.1,30,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Scandinavian Journal of Disability Research,Stockholm University Press,0,2.1,16,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Journal of Teaching and Learning for Graduate Employability,Deakin University,0,2,8,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Journal of Political Ecology,University of Arizona Libraries,0,2,17,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Tourism and Hospitality Management,Faculty of tourism and hospitality management,0,1.9,15,https://labweave.co/journals/fields/social-sciences
+Social Sciences,South African Journal of Education,Education Association of South Africa,310,8.9,16,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Journal of Technology and Science Education,OmniaScience,422,3.5,7,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Sociological Science,Society for Sociological Science,575,3.8,6,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Research & Politics,SAGE Publishing,800,3.6,12,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Social Media + Society,SAGE Publishing,1000,5.8,12,https://labweave.co/journals/fields/social-sciences
+Social Sciences,AERA Open,SAGE Publishing,1000,3.9,15,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Human Behavior and Emerging Technologies,Wiley,1070,5.7,14,https://labweave.co/journals/fields/social-sciences
+Social Sciences,International Journal for Educational Integrity,BMC,1340,13,22,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Journalism and Media,MDPI,1388,3.1,7,https://labweave.co/journals/fields/social-sciences
+Social Sciences,J,MDPI,1388,3.1,10,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Encyclopedia,MDPI,1388,6.5,7,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Politics and Governance,Cogitatio,1444,3.4,16,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Media and Communication,Cogitatio,1444,3.7,18,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Comparative Migration Studies,SpringerOpen,1490,3.4,13,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Journal of Transport and Land Use,University of Minnesota Libraries Publishing,1500,3.5,30,https://labweave.co/journals/fields/social-sciences
+Social Sciences,International Journal of Disaster Risk Science,SpringerOpen,1521,5.5,13,https://labweave.co/journals/fields/social-sciences
+Social Sciences,International Journal of Educational Research Open,Elsevier,1560,6.2,8,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Policy & Society,Oxford University Press,1570,10.9,30,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Genus,SpringerOpen,1590,3.4,8,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Societies,MDPI,1619,4.8,6,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Tourism and Hospitality,MDPI,1619,3.1,7,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Policy Design and Practice,Taylor & Francis Group,1680,4,13,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Computational Urban Science,Springer,1790,5.3,10,https://labweave.co/journals/fields/social-sciences
+Social Sciences,Crime Science,BMC,1890,3.7,13,https://labweave.co/journals/fields/social-sciences
+Agricultural and Biological Sciences,Food Technology and Biotechnology,University of Zagreb Faculty of Food Technology and Biotechnology,0,11.7,36,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Stress Biology,Springer,0,7.7,12,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Grain & Oil Science and Technology,KeAi Communications Co.,0,6.8,12,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Journal of Ethnic Foods,BMC,0,5.3,16,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Bulletin of the National Research Centre,SpringerOpen,0,4.8,12,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Plant Diversity,KeAi Communications Co.,0,4.7,19,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Animal Frontiers,Oxford University Press,0,4.3,20,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Journal of Cotton Research,BMC,0,3.7,15,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Journal of the Saudi Society of Agricultural Sciences,Springer,0,3.2,23,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Rice Science,Elsevier,0,3,40,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Aquaculture and Fisheries,KeAi Communications Co.,0,2.5,19,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,"Oilseeds and fats, crops and lipids",EDP Sciences,0,2,10,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Asian Pacific Journal of Tropical Biomedicine,Wolters Kluwer Medknow Publications,0,1.9,12,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Pharmaceutical Sciences,Tabriz University of Medical Sciences,0,1.8,4,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Turkish Journal of Zoology,The Scientific and Technological Research Council of Türkiye (TÜBİTAK),0,1.8,24,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Turkish Journal of Botany,The Scientific and Technological Research Council of Türkiye (TÜBİTAK),0,1.7,24,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Journal of Basic and Applied Zoology,SpringerOpen,0,1.7,47,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,"Revista de la Academia Colombiana de Ciencias Exactas, Físicas y Naturales","Academia Colombiana de Ciencias Exactas, Físicas y Naturales",0,1.6,28,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Cahiers Agricultures,EDP Sciences,0,1.5,12,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Brazilian Archives of Biology and Technology,Instituto de Tecnologia do Paraná (Tecpar),0,1.5,15,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Arthropod Systematics & Phylogeny,Senckenberg Gesellschaft für Naturforschung,0,1.5,12,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Journal of Plant Protection Research,Polish Academy of Sciences,0,1.4,30,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Tropical Life Sciences Research,Penerbit Universiti Sains Malaysia,0,1.4,20,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Agronomía Colombiana,"Centro Editorial of Facultad de Ciencias Agrarias, Universidad Nacional de Colombia",0,1.4,25,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Bio-based and Applied Economics,Firenze University Press,0,1.3,8,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Revista Facultad Nacional de Agronomía Medellín,"Universidad Nacional de Colombia, Sede Medellín",0,1.3,16,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Acta Botanica Croatica,"University of Zagreb, Faculty of Science, Department of Biology",0,1.3,45,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,European Journal of Taxonomy,Consortium of European Natural History Museums,0,1.3,29,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Advances in Horticultural Science,Firenze University Press,0,1.2,12,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Grasas y Aceites,Consejo Superior de Investigaciones Científicas,0,1.1,48,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Kafkas Universitesi Veteriner Fakültesi Dergisi,"Kafkas University, Faculty of Veterinary Medicine",0,1.1,21,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Archives of Biological Sciences,"University of Belgrade, University of Novi Sad",0,1.1,20,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Sociobiology,Universidade Estadual de Feira de Santana,0,1.1,26,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Plant Ecology and Evolution,Meise Botanic Garden,0,1.1,12,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Journal of Central European Agriculture,"University of Zagreb, Faculty of Agriculture",0,1,50,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Вавиловский журнал генетики и селекции,"Siberian Branch of the Russian Academy of Sciences, Federal Research Center Institute of Cytology and Genetics, The Vavilov Society of Geneticists and Breeders",0,1,8,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Acta Agriculturae Slovenica,University of Ljubljana Press (Založba Univerze v Ljubljani),0,1,18,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Spanish Journal of Agricultural Research,Consejo Superior de Investigaciones Científicas (CSIC),0,0.9,45,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Turkish Journal of Veterinary and Animal Sciences,The Scientific and Technological Research Council of Türkiye (TÜBİTAK),0,0.9,24,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Acta Biológica Colombiana,Universidad Nacional de Colombia,0,0.9,13,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Artificial Intelligence in Agriculture,KeAi Communications Co.,900,8.5,12,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Crop Journal,KeAi Communications Co.,990,6.5,22,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Advanced Agrochem,KeAi Communications Co.,1000,4.5,6,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Food Science of Animal Resources,Springer Nature,1190,5.6,6,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Stresses,MDPI,1388,5.1,7,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Discover Agriculture,Springer,1390,4.5,16,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Animal Nutrition,KeAi Communications Co.,1462,6.8,17,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Soil Security,Elsevier,1560,5.5,19,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Agricultural and Food Economics,SpringerOpen,1690,5.3,13,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Crop and Environment,Elsevier,1750,9,23,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Applied Biological Chemistry,SpringerOpen,1790,5.7,20,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,World Development Sustainability,Elsevier,1830,5.8,52,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,Measurement: Food,Elsevier,1890,5.3,32,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Agricultural and Biological Sciences,SOIL,Copernicus Publications,1925,8,30,https://labweave.co/journals/fields/agricultural-and-biological-sciences
+Environmental Science,Journal of Remote Sensing,AAAS (Science),0,9.6,16,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Belgian Journal of Zoology,Royal Belgian Institute for Natural Sciences,0,7.7,25,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Animal Biodiversity and Conservation,Museu de Ciències Naturals de Barcelona,0,5.5,20,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Regional Sustainability,KeAi Communications Co.,0,5.2,21,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Biology Letters,The Royal Society,0,3.8,19,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Water Science and Engineering,Elsevier,0,3.4,50,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Perspectives in Ecology and Conservation,Elsevier,0,3.4,45,https://labweave.co/journals/fields/environmental-science
+Environmental Science,"Chinese Journal of Population, Resources and Environment",KeAi Communications Co.,0,3.3,20,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Journal of Hydrology and Hydromechanics,Sciendo,0,2.6,8,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Annals of Forest Research,‘Marin Drăcea’ National Research-Development Institute in Forestry,0,2.5,12,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Journal of Landscape Ecology,Sciendo,0,2.2,16,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Knowledge and Management of Aquatic Ecosystems,EDP Sciences,0,2.2,12,https://labweave.co/journals/fields/environmental-science
+Environmental Science,iForest - Biogeosciences and Forestry,Italian Society of Silviculture and Forest Ecology (SISEF),0,2.2,40,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Water Science,Springer Nature,0,2.1,18,https://labweave.co/journals/fields/environmental-science
+Environmental Science,"Geography, Environment, Sustainability",Lomonosov Moscow State University,0,1.7,12,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Cerne,FEDERAL UNIVERSITY OF LAVRAS,0,1.3,30,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Water S.A.,Water Research Commission,0,1,53,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Oceanological and Hydrobiological Studies,Sciendo,0,1,32,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Acta Limnologica Brasiliensia,Associação Brasileira de Limnologia,0,1,50,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Mires and Peat,International Mire Conservation Group and International Peatland Society,0,1,50,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Arhiv za Higijenu Rada i Toksikologiju,Sciendo,0,1,25,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Ecología Austral,Asociación Argentina de Ecología,0,0.9,47,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Ecosistemas,Asociación Española de Ecología Terrestre,0,0.7,5,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Therya,Asociacion Mexicana de Mastozoología A.C.,0,0.7,8,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Revista Mexicana de Biodiversidad,Universidad Nacional Autónoma de México,0,0.7,20,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Sociedade & Natureza,Editora da Universidade Federal de Uberlândia,0,0.6,24,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Acta Scientiarum: Biological Sciences,Universidade Estadual de Maringá,0,0.5,32,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Revista de Biología Tropical,Universidad de Costa Rica,0,0.5,5,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Desenvolvimento e Meio Ambiente,Universidade Federal do Paraná,0,0.2,45,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Environmental Chemistry and Ecotoxicology,KeAi Communications Co.,700,6.6,14,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Water Cycle,KeAi Communications Co.,700,5.7,8,https://labweave.co/journals/fields/environmental-science
+Environmental Science,HydroResearch,KeAi Communications Co.,700,12.6,16,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Water-Energy Nexus,KeAi Communications Co.,900,6.7,23,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Global Transitions,KeAi Communications Co.,900,5.7,13,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Emerging Contaminants,KeAi Communications Co.,980,9.1,12,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Natural Hazards Research,KeAi Communications Co.,1000,6.6,15,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Waste Management Bulletin,Elsevier,1045,10.3,13,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Waste,MDPI,1156,6.3,6,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Case Studies in Chemical and Environmental Engineering,Elsevier,1290,9.1,8,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Toxicology Reports,Elsevier,1360,5.5,12,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Desalination and Water Treatment,Elsevier,1400,8.7,11,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Microplastics and Nanoplastics,SpringerOpen,1540,7.2,20,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Geography and Sustainability,Elsevier,1700,5.8,44,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Cleaner Waste Systems,Elsevier,1840,5.8,16,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Journal of Xenobiotics,MDPI,1850,6.6,6,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Hydrology and Earth System Sciences,Copernicus Publications,1925,8.7,40,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Natural Hazards and Earth System Sciences,Copernicus Publications,1925,7.2,43,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Earth System Dynamics,Copernicus Publications,1925,7.8,36,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Resources,MDPI,2081,7.1,6,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Recycling,MDPI,2081,5.6,6,https://labweave.co/journals/fields/environmental-science
+Environmental Science,npj Ocean Sustainability,Nature Portfolio,2090,6.2,27,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Eco-Environment & Health,Elsevier,2200,11,34,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Environmental Advances,Elsevier,2350,7.9,16,https://labweave.co/journals/fields/environmental-science
+Environmental Science,Ecosystems and People,Taylor & Francis Group,2370,5.6,42,https://labweave.co/journals/fields/environmental-science
+"Biochemistry, Genetics and Molecular Biology",Journal of Ginseng Research,Elsevier,0,5.4,32,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",SLAS Discovery,Elsevier,0,3.6,13,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Turkish Journal of Biology,The Scientific and Technological Research Council of Türkiye (TÜBİTAK),0,3.4,24,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",BioImpacts,Tabriz University of Medical Sciences,0,3,5,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Biophysics Reports,Science Press,0,2.4,8,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Croatian Medical Journal,"Medicinska naklada, Zagreb",0,1.9,10,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Egyptian Journal of Medical Human Genetics,SpringerOpen,0,1.8,18,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Forensic Sciences Research,Oxford University Press,0,1.4,26,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Comptes Rendus Biologies,Académie des sciences,0,1.1,9,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Non-coding RNA Research,KeAi Communications Co.,1100,7.9,6,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",International Journal of Biological Sciences,Ivyspring International Publisher,1303,10.6,12,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Bioresources and Bioprocessing,SpringerOpen,1990,6.7,13,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Gels,MDPI,2428,8.1,6,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Molecules and Cells,Elsevier,2500,7,15,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Protein & Cell,Oxford University Press,2570,8.3,13,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",GigaScience,Oxford University Press,2638,10.1,29,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Mycosphere,Mushroom Research Foundation,2674,13.4,4,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",APL Bioengineering,AIP Publishing,2750,6.6,19,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Cell Death Discovery,Nature Portfolio,2790,11.3,9,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Frontiers in Genome Editing,Frontiers,2949,7.1,13,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Current Research in Biotechnology,Elsevier,2950,6.7,16,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Molecular Biomedicine,Springer,2990,11.4,10,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Biotechnology for Biofuels and Bioproducts,BMC,2990,9.4,16,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",Cellular & Molecular Biology Letters,BMC,2990,10.5,14,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+"Biochemistry, Genetics and Molecular Biology",BioDesign Research,AAAS (Science),3000,8.7,12,https://labweave.co/journals/fields/biochemistry-genetics-and-molecular-biology
+Computer Science,International Journal of Educational Technology in Higher Education,SpringerOpen,0,47.2,6,https://labweave.co/journals/fields/computer-science
+Computer Science,Computational Linguistics,The MIT Press,0,18.9,50,https://labweave.co/journals/fields/computer-science
+Computer Science,Transactions of the Association for Computational Linguistics,The MIT Press,0,14.3,8,https://labweave.co/journals/fields/computer-science
+Computer Science,High-Confidence Computing,Elsevier,0,13.5,49,https://labweave.co/journals/fields/computer-science
+Computer Science,Data Science and Management,KeAi Communications Co.,0,9.5,12,https://labweave.co/journals/fields/computer-science
+Computer Science,Open Praxis,International Council for Open and Distance Education (ICDE),0,9,13,https://labweave.co/journals/fields/computer-science
+Computer Science,International Review of Research in Open and Distributed Learning,Athabasca University Press,0,8,29,https://labweave.co/journals/fields/computer-science
+Computer Science,Big Data Mining and Analytics,Tsinghua University Press,0,7.4,8,https://labweave.co/journals/fields/computer-science
+Computer Science,Australasian Journal of Educational Technology,ASCILITE,0,7,36,https://labweave.co/journals/fields/computer-science
+Computer Science,Computational Visual Media,Tsinghua University Press,0,6.8,16,https://labweave.co/journals/fields/computer-science
+Computer Science,"Visual Computing for Industry, Biomedicine, and Art",SpringerOpen,0,6.4,5,https://labweave.co/journals/fields/computer-science
+Computer Science,International Journal of Interactive Multimedia and Artificial Intelligence,Universidad Internacional de La Rioja (UNIR),0,5.3,30,https://labweave.co/journals/fields/computer-science
+Computer Science,The Journal of Artificial Intelligence Research,AI Access Foundation,0,5.1,27,https://labweave.co/journals/fields/computer-science
+Computer Science,Digital Communications and Networks,KeAi Communications Co.,0,4.6,30,https://labweave.co/journals/fields/computer-science
+Computer Science,RIED: Revista Iberoamericana de Educación a Distancia,Asociación Iberoamericana de Educación Superior y a Distancia (AIESAD),0,4.1,12,https://labweave.co/journals/fields/computer-science
+Computer Science,Blockchain: Research and Applications,Elsevier,0,4,53,https://labweave.co/journals/fields/computer-science
+Computer Science,Journal of Open Source Software,Journal of Open Source Software,0,3.5,12,https://labweave.co/journals/fields/computer-science
+Computer Science,Pixel-Bit,Universidad de Sevilla,0,3.5,8,https://labweave.co/journals/fields/computer-science
+Computer Science,International Journal of Computing and Digital Systems,University of Bahrain,0,3.1,16,https://labweave.co/journals/fields/computer-science
+Computer Science,Research and Practice in Technology Enhanced Learning,The Asia-Pacific Society for Computers in Education (APSCE),0,2.9,13,https://labweave.co/journals/fields/computer-science
+Computer Science,Transactions on Cryptographic Hardware and Embedded Systems,Ruhr-Universität Bochum,0,2.7,11,https://labweave.co/journals/fields/computer-science
+Computer Science,Information Technology and Libraries,American Library Association,0,2.4,26,https://labweave.co/journals/fields/computer-science
+Computer Science,Libri,De Gruyter,0,2.4,30,https://labweave.co/journals/fields/computer-science
+Computer Science,IACR Transactions on Symmetric Cryptology,Ruhr-Universität Bochum,0,2.3,12,https://labweave.co/journals/fields/computer-science
+Computer Science,Canadian Journal of Learning and Technology,The Canadian Network for Innovation in Education (CNIE),0,2.3,15,https://labweave.co/journals/fields/computer-science
+Computer Science,College and Research Libraries,Association of College and Research Libraries,0,2.1,45,https://labweave.co/journals/fields/computer-science
+Computer Science,Journal of Internet Services and Applications,Brazilian Computing Society (SBC),0,2.1,13,https://labweave.co/journals/fields/computer-science
+Computer Science,Journal of Learning for Development,Commonwealth of Learning,0,2.1,24,https://labweave.co/journals/fields/computer-science
+Computer Science,Knowledge Management & E-Learning: An International Journal,Hong Kong Bao Long Accounting & Secretarial Limited,0,2,25,https://labweave.co/journals/fields/computer-science
+Computer Science,Journal of Educational Technology Development and Exchange,The University of Southern Mississippi,0,1.9,6,https://labweave.co/journals/fields/computer-science
+Computer Science,Advances in Distributed Computing and Artificial Intelligence Journal,Ediciones Universidad de Salamanca,0,1.8,4,https://labweave.co/journals/fields/computer-science
+Computer Science,Vietnam Journal of Computer Science,World Scientific Publishing,0,1.7,13,https://labweave.co/journals/fields/computer-science
+Computer Science,Інформаційні технології і засоби навчання,Institute for Digitalisation of Education of the NAES of Ukraine,0,1.5,40,https://labweave.co/journals/fields/computer-science
+Computer Science,JOIV: International Journal on Informatics Visualization,Society of Visual Informatics,0,1.4,16,https://labweave.co/journals/fields/computer-science
+Computer Science,Journal of the Medical Library Association,"University Library System, University of Pittsburgh",0,1.4,26,https://labweave.co/journals/fields/computer-science
+Computer Science,Interaction Design and Architecture(s),ASLERD,0,1.2,20,https://labweave.co/journals/fields/computer-science
+Computer Science,Journal of the Brazilian Computer Society,Sociedade Brasileira de Computação,0,1.2,13,https://labweave.co/journals/fields/computer-science
+Computer Science,Logical Methods in Computer Science,Logical Methods in Computer Science e.V.,0,1.1,33,https://labweave.co/journals/fields/computer-science
+Computer Science,Evidence Based Library and Information Practice,University of Alberta,0,1.1,12,https://labweave.co/journals/fields/computer-science
+Computer Science,Information Research: An International Electronic Journal,University of Borås,0,1,45,https://labweave.co/journals/fields/computer-science
+Computer Science,Quantum,Verein zur Förderung des Open Access Publizierens in den Quantenwissenschaften,481,6.6,16,https://labweave.co/journals/fields/computer-science
+Computer Science,International Journal of Cognitive Computing in Engineering,KeAi Communications Co.,700,9.3,24,https://labweave.co/journals/fields/computer-science
+Computer Science,Cyber Security and Applications,KeAi Communications Co.,800,17.8,16,https://labweave.co/journals/fields/computer-science
+Computer Science,Natural Language Processing Journal,Elsevier,915,10.6,27,https://labweave.co/journals/fields/computer-science
+Computer Science,Healthcare Analytics,Elsevier,1050,9.8,25,https://labweave.co/journals/fields/computer-science
+Computer Science,Frontiers in Big Data,Frontiers,1359,6.9,13,https://labweave.co/journals/fields/computer-science
+Computer Science,BioMedInformatics,MDPI,1388,7.1,6,https://labweave.co/journals/fields/computer-science
+Computer Science,Data Science and Engineering,SpringerOpen,1390,7.1,12,https://labweave.co/journals/fields/computer-science
+Computer Science,IoT,MDPI,1619,6.4,11,https://labweave.co/journals/fields/computer-science
+Computer Science,Web Semantics,Elsevier,1730,9.7,21,https://labweave.co/journals/fields/computer-science
+Computer Science,Computers and Education Open,Elsevier,1790,19,28,https://labweave.co/journals/fields/computer-science
+Computer Science,International Journal of Network Dynamics and Intelligence,Scilight Press Pty,1800,8.1,18,https://labweave.co/journals/fields/computer-science
+Computer Science,"Journal of Cloud Computing: Advances, Systems and Applications",SpringerOpen,1890,9.4,13,https://labweave.co/journals/fields/computer-science
+Materials Science,Nano Materials Science,KeAi Communications Co.,0,9.2,12,https://labweave.co/journals/fields/materials-science
+Materials Science,Polyoxometalates,Tsinghua University Press,0,7.3,8,https://labweave.co/journals/fields/materials-science
+Materials Science,Beilstein Journal of Nanotechnology,Beilstein-Institut,0,4.3,23,https://labweave.co/journals/fields/materials-science
+Materials Science,Advanced Industrial and Engineering Polymer Research,KeAi Communications Co.,0,3.7,15,https://labweave.co/journals/fields/materials-science
+Materials Science,Journal of Advanced Dielectrics,World Scientific Publishing,0,2.9,18,https://labweave.co/journals/fields/materials-science
+Materials Science,Next Materials,Elsevier,0,2.6,16,https://labweave.co/journals/fields/materials-science
+Materials Science,eXPRESS Polymer Letters,Budapest University of Technology and Economics,0,2.5,14,https://labweave.co/journals/fields/materials-science
+Materials Science,Karbala International Journal of Modern Science,University of Kerbala,0,2,12,https://labweave.co/journals/fields/materials-science
+Materials Science,Processing and Application of Ceramics,University of Novi Sad,0,1.3,10,https://labweave.co/journals/fields/materials-science
+Materials Science,Indian Journal of Pure & Applied Physics,NISCAIR,0,0.6,18,https://labweave.co/journals/fields/materials-science
+Materials Science,Nano TransMed,KeAi Communications Co.,840,22.8,8,https://labweave.co/journals/fields/materials-science
+Materials Science,Nano Biomedicine and Engineering,KeAi Communications Co.,1000,8.4,8,https://labweave.co/journals/fields/materials-science
+Materials Science,Journal of Magnesium and Alloys,KeAi Communications Co.,1500,13.6,24,https://labweave.co/journals/fields/materials-science
+Materials Science,Chemical Physics Impact,Elsevier,1670,8.1,11,https://labweave.co/journals/fields/materials-science
+Materials Science,Corrosion Communications,Elsevier,1800,8.6,81,https://labweave.co/journals/fields/materials-science
+Materials Science,Nano Research,Tsinghua University Press,1946,7.5,12,https://labweave.co/journals/fields/materials-science
+Materials Science,Giant,Elsevier,2065,10.5,10,https://labweave.co/journals/fields/materials-science
+Materials Science,Journal of Advanced Ceramics,Tsinghua University Press,2353,14.9,12,https://labweave.co/journals/fields/materials-science
+Health Professions,Family Medicine and Community Health,BMJ Publishing Group,0,3.6,20,https://labweave.co/journals/fields/health-professions
+Health Professions,Israel Journal of Health Policy Research,BMC,0,3.3,28,https://labweave.co/journals/fields/health-professions
+Health Professions,Journal of Primary Health Care,CSIRO Publishing,0,1.7,28,https://labweave.co/journals/fields/health-professions
+Health Professions,Revista de Pesquisa Cuidado é Fundamental Online,Universidade Federal do Estado do Rio de Janeiro,0,1.6,20,https://labweave.co/journals/fields/health-professions
+Health Professions,Rural and Remote Health,James Cook University,0,1.2,8,https://labweave.co/journals/fields/health-professions
+Health Professions,International Journal of Adolescent Medicine and Health,De Gruyter,0,1.2,17,https://labweave.co/journals/fields/health-professions
+Health Professions,Pediatric Quality & Safety,Wolters Kluwer,0,1,20,https://labweave.co/journals/fields/health-professions
+Health Professions,Patient Experience Journal,The Beryl Institute,0,0.8,26,https://labweave.co/journals/fields/health-professions
+Health Professions,Cadernos de Saúde Coletiva,Instituto de Estudos em Saúde Coletiva da Universidade Federal do Rio de Janeiro,0,0.7,11,https://labweave.co/journals/fields/health-professions
+Health Professions,Saúde e Sociedade,Universidade de São Paulo,0,0.7,12,https://labweave.co/journals/fields/health-professions
+Health Professions,Revista Brasileira de Medicina do Trabalho,Associação Nacional de Medicina do Trabalho,0,0.7,65,https://labweave.co/journals/fields/health-professions
+Health Professions,Revista Brasileira de Medicina de Família e Comunidade,Sociedade Brasileira de Medicina de Família e Comunidade,0,0.5,16,https://labweave.co/journals/fields/health-professions
+Health Professions,Revista Brasileira de Saúde Ocupacional,Fundação Jorge Duprat Figueiredo de Segurança e Medicina do Trabalho - FUNDACENTRO,0,0.4,53,https://labweave.co/journals/fields/health-professions
+Health Professions,Interactive Journal of Medical Research,JMIR Publications,1985,6.2,19,https://labweave.co/journals/fields/health-professions
+Health Professions,JMIR Human Factors,JMIR Publications,1985,4.4,19,https://labweave.co/journals/fields/health-professions
+Health Professions,Digital Health,SAGE Publishing,2000,4.3,15,https://labweave.co/journals/fields/health-professions
+Health Professions,Public Health Reviews,Frontiers,2290,4.2,5,https://labweave.co/journals/fields/health-professions
+Psychology,International Journal of Wellbeing,International Journal of Wellbeing,0,5,10,https://labweave.co/journals/fields/psychology
+Psychology,Journal of Pacific Rim Psychology,SAGE Publishing,0,3.9,20,https://labweave.co/journals/fields/psychology
+Psychology,Journal of Psychedelic Studies,Akadémiai Kiadó,0,3.2,34,https://labweave.co/journals/fields/psychology
+Psychology,Clinical Psychology in Europe,PsychOpen GOLD/ Leibniz Institute for Psychology,0,3.1,16,https://labweave.co/journals/fields/psychology
+Psychology,Open Mind,The MIT Press,0,3,53,https://labweave.co/journals/fields/psychology
+Psychology,Indian Journal of Psychological Medicine,SAGE Publishing,0,2.5,12,https://labweave.co/journals/fields/psychology
+Psychology,Middle East Current Psychiatry,SpringerOpen,0,2.3,9,https://labweave.co/journals/fields/psychology
+Psychology,Europe's Journal of Psychology,PsychOpen GOLD/ Leibniz Institute for Psychology,0,1.9,31,https://labweave.co/journals/fields/psychology
+Psychology,International Journal of Serious Games,Serious Games Society,0,1.8,12,https://labweave.co/journals/fields/psychology
+Psychology,Health Psychology Report,Termedia Publishing House,0,1.4,8,https://labweave.co/journals/fields/psychology
+Psychology,Psychology in Russia: State of Art,M.V. Lomonosov Moscow State University,0,1.4,14,https://labweave.co/journals/fields/psychology
+Psychology,Психологическая наука и образование,Moscow State University of Psychology and Education,0,1.3,12,https://labweave.co/journals/fields/psychology
+Psychology,Trends in Psychiatry and Psychotherapy,Associação de Psiquiatria do Rio Grande do Sul,0,1.3,13,https://labweave.co/journals/fields/psychology
+Psychology,Культурно-историческая психология,Moscow State University of Psychology and Education,0,1.2,12,https://labweave.co/journals/fields/psychology
+Psychology,Psikiyatride Güncel Yaklaşımlar,Psikiyatride Güncel Yaklaşımlar,0,1.1,16,https://labweave.co/journals/fields/psychology
+Psychology,Brazilian Journal of Psychiatry,Associação Brasileira de Psiquiatria (ABP),0,1,8,https://labweave.co/journals/fields/psychology
+Psychology,The European Journal of Humour Research,Cracow Tertium Society for the Promotion of Language Studies,0,0.9,6,https://labweave.co/journals/fields/psychology
+Psychology,Psihologija,Drustvo Psihologa Srbije,0,0.9,24,https://labweave.co/journals/fields/psychology
+Psychology,Interdisciplinary Description of Complex Systems,Croatian Interdisciplinary Society,0,0.7,21,https://labweave.co/journals/fields/psychology
+Psychology,Paidéia (Ribeirão Preto),"Universidade de São Paulo, Faculdade de Filosofia Ciências e Letras de Ribeirão Preto, Programa de Pós-Graduação em Psicologia",0,0.7,36,https://labweave.co/journals/fields/psychology
+Psychology,Psykhe,Pontificia Universidad Católica de Chile,0,0.6,20,https://labweave.co/journals/fields/psychology
+Psychology,Ankara Üniversitesi Eğitim Bilimleri Fakültesi Özel Eğitim Dergisi,Ankara University,0,0.6,64,https://labweave.co/journals/fields/psychology
+Psychology,Indian Journal of Social Psychiatry,Wolters Kluwer Medknow Publications,0,0.6,12,https://labweave.co/journals/fields/psychology
+Psychology,Sleep Science,Thieme Revinter Publicações Ltda.,0,0.6,5,https://labweave.co/journals/fields/psychology
+Psychology,Anuario de Psicología,Edicions de la Universitat de Barcelona,0,0.5,14,https://labweave.co/journals/fields/psychology
+Psychology,Psicologia: Ciência e Profissão,Conselho Federal de Psicologia,0,0.5,28,https://labweave.co/journals/fields/psychology
+Psychology,Voices,GAMUT - Grieg Academy Music Therapy Research Centre (NORCE & University of Bergen),0,0.4,34,https://labweave.co/journals/fields/psychology
+Psychology,Psicologia em Estudo,Universidade Estadual de Maringá,0,0.4,28,https://labweave.co/journals/fields/psychology
+Psychology,Psicologia USP,Universidade de São Paulo,0,0.4,32,https://labweave.co/journals/fields/psychology
+Psychology,Psico-USF,"Universidade de São Francisco, Programa de Pós-Graduação Stricto Sensu em Psicologia",0,0.3,36,https://labweave.co/journals/fields/psychology
+Psychology,Research in Psychotherapy,PAGEPress Publications,428,4.2,10,https://labweave.co/journals/fields/psychology
+Psychology,Computers in Human Behavior: Artificial Humans,Elsevier,810,9.8,24,https://labweave.co/journals/fields/psychology
+Psychology,npj Mental Health Research,Nature Portfolio,1440,11.1,26,https://labweave.co/journals/fields/psychology
+Psychology,Journal of Behavioral Addictions,Akadémiai Kiadó,1497,7,29,https://labweave.co/journals/fields/psychology
+Psychology,"European Journal of Investigation in Health, Psychology and Education",MDPI,1850,4.5,8,https://labweave.co/journals/fields/psychology
+Psychology,BMC Psychology,BMC,2090,4.4,24,https://labweave.co/journals/fields/psychology
+Psychology,Behavioral Sciences,MDPI,2775,4,6,https://labweave.co/journals/fields/psychology
+Psychology,European Journal of Psychotraumatology,Taylor & Francis Group,2840,4.1,18,https://labweave.co/journals/fields/psychology
+Psychology,JMIR Serious Games,JMIR Publications,2950,4.9,22,https://labweave.co/journals/fields/psychology
+"Business, Management and Accounting",AJAR (Asian Journal of Accounting Research),Emerald Publishing,0,6,12,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Journal of Work-Applied Management,Emerald Publishing,0,5.9,12,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Future Business Journal,SpringerOpen,0,5.7,9,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting","Journal of Entrepreneurship, Management and Innovation",Cognitione Foundation for the Dissemination of Knowledge and Science,0,4.7,28,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",International Journal of Data and Network Science,Growing Science,0,4.7,8,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",European Journal of Management and Business Economics,Emerald Publishing,0,4,43,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Pakistan Journal of Commerce and Social Sciences,Johar Education Society,0,3.8,12,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Journal of Humanitarian Logistics and Supply Chain Management,Emerald Publishing,0,3.8,46,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Amfiteatru Economic,Editura ASE,0,3.3,16,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Organization Management Journal,Emerald Publishing,0,2.7,8,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",International Journal of Industrial Engineering and Management,"University of Novi Sad, Faculty of Technical Sciences",0,2.6,26,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Foresight and STI Governance,National Research University Higher School of Economics,0,2.1,25,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Studies in Business and Economics,Sciendo,0,2.1,30,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Journal of Islamic Monetary Economics and Finance,Bank Indonesia,0,1.9,24,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",International Journal of Innovation Studies,KeAi Communications Co.,0,1.9,19,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Journal of Innovation Management,"Universidade do Porto, Faculdade de Engenharia (FEUP)",0,1.9,25,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Innovar: Revista de Ciencias Administrativas y Sociales,Universidad Nacional de Colombia,0,1.8,53,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Journal of Technology Management & Innovation,Universidad Alberto Hurtado,0,1.7,12,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Decision Science Letters,Growing Science,0,1.7,20,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",M@n@gement,Association International de Management Stratégique (AIMS),0,1.6,70,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Accounting,Growing Science,0,1.4,20,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Strategic Management,"University of Novi Sad - Faculty of Economics, Subotica",0,1.3,25,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",BAR: Brazilian Administration Review,Associação Nacional de Pós-Graduação e Pesquisa em Administração (ANPAD),0,1.2,40,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",RAE: Revista de Administração de Empresas,"Fundação Getulio Vargas, Escola de Administração de Empresas de São Paulo",0,1,32,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Journal of Intelligence Studies in Business,Halmstad University,0,0.9,8,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",INFORMS Transactions on Education,Institute for Operations Research and the Management Sciences (INFORMS),0,0.5,52,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",International Research Journal of Business Studies,Prasetiya Mulya Publishing,0,0.5,14,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",RAC: Revista de Administração Contemporânea,Associação Nacional de Pós-Graduação e Pesquisa em Administração (ANPAD),0,0.5,20,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Revista Contabilidade & Finanças,Universidade de São Paulo,0,0.4,17,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Cadernos EBAPE.BR,"Fundação Getulio Vargas, Escola Brasileira de Administração Pública e de Empresas",0,0.3,37,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Organizações & Sociedade,Universidade Federal da Bahia,0,0.3,48,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Supply Chain Analytics,Elsevier,1115,7.6,18,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Journal of Theoretical and Applied Electronic Commerce Research,MDPI,1156,5.6,6,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting","Journal of Open Innovation: Technology, Market and Complexity",Elsevier,1250,12.4,15,https://labweave.co/journals/fields/business-management-and-accounting
+"Business, Management and Accounting",Transnational Corporations Review,Elsevier,1400,5.8,71,https://labweave.co/journals/fields/business-management-and-accounting
+Earth and Planetary Sciences,China Geology,KeAi Communications Co.,0,2.8,16,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Tropical Cyclone Research and Review,KeAi Communications Co.,0,2.3,30,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Comptes Rendus. Géoscience,Académie des sciences,0,2.3,18,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Turkish Journal of Earth Sciences,The Scientific and Technological Research Council of Türkiye (TÜBİTAK),0,2.1,24,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Comptes Rendus. Palevol,Muséum national d'Histoire naturelle,0,1.8,48,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Palaeontologia Electronica,Coquina Press,0,1.7,20,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Lethaia,Scandinavian University Press,0,1.7,29,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Annals of Geophysics,Istituto Nazionale di Geofisica e Vulcanologia (INGV),0,1.6,28,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Earth Sciences Research Journal,Universidad Nacional de Colombia,0,1.6,20,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Geodesy and Geodynamics,KeAi Communications Co.,0,1.5,15,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Brazilian Journal of Oceanography,Universidade de São Paulo,0,1.4,53,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Ocean and Coastal Research,Instituto Oceanográfico da Universidade de São Paulo,0,1.4,7,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Oceanologia,Institute of Oceanology of the Polish Academy of Sciences,0,1.4,24,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Геодинамика и тектонофизика,"Russian Academy of Sciences, Siberian Branch, Institute of the Earth's crust",0,1,24,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Geologica Acta,Universitat de Barcelona (UB); Universitat Autònoma de Barcelona (UAB); Institut Cartogràgic i Geològic de Catalunya (ICGC); i Institut Català de Paleontologia (ICP),0,0.7,33,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Geofísica Internacional,"Universidad Nacional Autónoma de México, Instituto de Geofísica",0,0.6,12,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Boletín de la Sociedad Geológica Mexicana,Universidad Nacional Autónoma de México,0,0.6,20,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Revista Mexicana de Ciencias Geológicas,Universidad Nacional Autónoma de México,0,0.5,32,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Weather and Climate Dynamics,Copernicus Publications,1444,4.3,14,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Earth System Science Data,Copernicus Publications,1497,13.5,35,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Geochronology,Copernicus Publications,1711,4.3,19,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Atmospheric Chemistry and Physics,Copernicus Publications,1925,6.1,16,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,The Cryosphere,Copernicus Publications,1925,5.4,37,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Biogeosciences,Copernicus Publications,1925,5.4,15,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Earth Surface Dynamics,Copernicus Publications,1925,4.8,20,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Ocean Science,Copernicus Publications,1925,3.8,38,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Earth and Planetary Sciences,Atmospheric Measurement Techniques,Copernicus Publications,1925,5,14,https://labweave.co/journals/fields/earth-and-planetary-sciences
+Arts and Humanities,Studies in Second Language Learning and Teaching,Adam Mickiewicz University in Poznań,0,7.4,12,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Language Learning and Technology,National Foreign Language Resource Center,0,6.4,7,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Yale Journal of Biology and Medicine,Yale University,0,5,20,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Japanese Journal of Religious Studies,"Nanzan Institute for Religion and Culture, Nagoya",0,2.1,8,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Russian Journal of Linguistics,Peoples’ Friendship University of Russia (RUDN University),0,1.9,14,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,"Ergo, An Open Access Journal of Philosophy",Michigan Publishing,0,1.8,26,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,JoSTrans: The Journal of Specialised Translation,ZHAW,0,1.6,50,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,TESL-EJ,TESL-EJ,0,1.5,12,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Linguistics,De Gruyter,0,1.5,38,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Environmental Humanities,Duke University Press,0,1.4,20,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Journal of Ethics and Social Philosophy,NYU Abu Dhabi,0,1.3,24,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Semiotica,De Gruyter,0,1.3,15,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Ikala: Revista de Lenguaje y Cultura,Universidad de Antioquia,0,1.2,12,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Informal Logic,University of Windsor,0,1.1,12,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Linguistic Typology,De Gruyter,0,0.9,48,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Hermes,Aarhus University,0,0.8,35,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Studies in Self-Access Learning Journal,Kanda University of International Studies,0,0.6,8,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Revista Brasileira de Linguística Aplicada,Universidade Federal de Minas Gerais,0,0.6,21,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Journal of Electronic Publishing,Michigan Publishing,0,0.6,16,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Empirical Musicology Review,The Ohio State University Libraries,0,0.6,19,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Museum & Society,University of Leicester,0,0.6,24,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Boletim do Museu Paraense Emílio Goeldi. Ciências Humanas,MCTI/Museu Paraense Emílio Goeldi,0,0.5,50,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Music Theory Online,Society for Music Theory,0,0.5,42,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Zygon,Open Library of Humanities,0,0.5,23,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Journal de la Société des Américanistes,Société des américanistes,0,0.4,60,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Trabajos de Prehistoria,Consejo Superior de Investigaciones Científicas,0,0.3,48,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Trabalhos em Linguística Aplicada,Universidade Estadual de Campinas,0,0.3,8,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Linguistik Online,Bern Open Publishing,0,0.3,25,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Transformative Works and Cultures,Organization for Transformative Works,0,0.3,30,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Histoire Épistémologie Langage,Société d’histoire et d’épistémologie des sciences du langage,0,0.3,44,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,"História, Ciências, Saúde: Manguinhos","Fundação Oswaldo Cruz, Casa de Oswaldo Cruz",0,0.2,53,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,"Arbor: Ciencia, Pensamiento y Cultura",Consejo Superior de Investigaciones Científicas,0,0.2,48,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Digital Humanities Quarterly,Alliance of Digital Humanities Organizations,0,0.2,24,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,International Journal of Education and the Arts,Pennsylvania State University,0,0.2,12,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Bulletins et Mémoires de la Société d’Anthropologie de Paris,Société d'Anthropologie de Paris,0,0.2,24,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Pratiques,Centre de recherche sur les médiations (Université de Lorraine),0,0.2,52,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,"Anuario del Seminario de Filología Vasca ""Julio de Urquijo""",UPV/EHU Press,0,0.2,23,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Enlighten,Institut Agama Islam Negeri Langsa,0,0.1,12,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,BMGN: Low Countries Historical Review,openjournals.nl,0,0.1,40,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Prace Naukowe Uniwersytetu Ekonomicznego we Wrocławiu,Wydawnictwo Uniwersytetu Ekonomicznego we Wrocławiu,0,0.1,8,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Open Linguistics,De Gruyter,802,1.6,36,https://labweave.co/journals/fields/arts-and-humanities
+Arts and Humanities,Signals,MDPI,1388,2.5,11,https://labweave.co/journals/fields/arts-and-humanities
+Mathematics,Journal of Statistical Software,Foundation for Open Access Statistics,0,17.6,53,https://labweave.co/journals/fields/mathematics
+Mathematics,Journal of Umm Al-Qura University for Applied Sciences,Springer,0,7.3,15,https://labweave.co/journals/fields/mathematics
+Mathematics,Journal of the European Mathematical Society,EMS Press,0,3.3,100,https://labweave.co/journals/fields/mathematics
+Mathematics,Quantum Topology,EMS Press,0,2.7,58,https://labweave.co/journals/fields/mathematics
+Mathematics,Opuscula Mathematica,AGH Univeristy of Science and Technology Press,0,2.6,22,https://labweave.co/journals/fields/mathematics
+Mathematics,Nonlinear Analysis,Vilnius University Press,0,2.4,4,https://labweave.co/journals/fields/mathematics
+Mathematics,"Annales de l'Institut Henri Poincaré. C, Analyse non Linéaire",EMS Press,0,2,76,https://labweave.co/journals/fields/mathematics
+Mathematics,Bayesian Analysis,International Society for Bayesian Analysis,0,1.8,24,https://labweave.co/journals/fields/mathematics
+Mathematics,Mathematical Modelling and Analysis,Vilnius Gediminas Technical University,0,1.8,15,https://labweave.co/journals/fields/mathematics
+Mathematics,Revista Matemática Iberoamericana,EMS Press,0,1.6,59,https://labweave.co/journals/fields/mathematics
+Mathematics,Algebraic Geometry,Foundation Compositio Mathematica,0,1.6,52,https://labweave.co/journals/fields/mathematics
+Mathematics,Journal of Spectral Theory,EMS Press,0,1.5,82,https://labweave.co/journals/fields/mathematics
+Mathematics,Zeitschrift für Analysis und ihre Anwendungen,EMS Press,0,1.4,52,https://labweave.co/journals/fields/mathematics
+Mathematics,Journal of Data Science,"School of Statistics, Renmin University of China",0,1.4,8,https://labweave.co/journals/fields/mathematics
+Mathematics,Interfaces and Free Boundaries,EMS Press,0,1.3,69,https://labweave.co/journals/fields/mathematics
+Mathematics,Austrian Journal of Statistics,Austrian Statistical Society,0,1.1,24,https://labweave.co/journals/fields/mathematics
+Mathematics,Atti della Accademia Nazionale dei Lincei. Rendiconti Lincei. Matematica e Applicazioni,EMS Press,0,1,40,https://labweave.co/journals/fields/mathematics
+Mathematics,Annales de la Faculté des Sciences de Toulouse,Université de Toulouse,0,1,75,https://labweave.co/journals/fields/mathematics
+Mathematics,Turkish Journal of Mathematics,The Scientific and Technological Research Council of Türkiye (TÜBİTAK),0,0.9,24,https://labweave.co/journals/fields/mathematics
+Mathematics,Ars Mathematica Contemporanea,University of Primorska Press,0,0.8,50,https://labweave.co/journals/fields/mathematics
+Mathematics,Electronic Journal of Combinatorics,Electronic Journal of Combinatorics,0,0.8,24,https://labweave.co/journals/fields/mathematics
+Mathematics,Documenta Mathematica,Deutsche Mathematiker-Vereinigung e.V.,0,0.8,25,https://labweave.co/journals/fields/mathematics
+Mathematics,Miskolc Mathematical Notes,Miskolc University Press,0,0.8,20,https://labweave.co/journals/fields/mathematics
+Mathematics,"Groups, Geometry, and Dynamics",EMS Press,0,0.8,100,https://labweave.co/journals/fields/mathematics
+Mathematics,Comptes Rendus. Mathématique,Académie des sciences,0,0.8,30,https://labweave.co/journals/fields/mathematics
+Mathematics,"Symmetry, Integrability and Geometry: Methods and Applications",National Academy of Science of Ukraine,0,0.7,12,https://labweave.co/journals/fields/mathematics
+Mathematics,Journal of Noncommutative Geometry,EMS Press,0,0.7,100,https://labweave.co/journals/fields/mathematics
+Mathematics,Discrete Mathematics & Theoretical Computer Science,Discrete Mathematics & Theoretical Computer Science,0,0.5,52,https://labweave.co/journals/fields/mathematics
+Mathematics,Electronic Journal of Qualitative Theory of Differential Equations,University of Szeged,0,0.5,25,https://labweave.co/journals/fields/mathematics
+Mathematics,Mathematica Bohemica,Institute of Mathematics of the Czech Academy of Science,0,0.1,52,https://labweave.co/journals/fields/mathematics
+Mathematics,Kuwait Journal of Science,Elsevier,1100,3.7,20,https://labweave.co/journals/fields/mathematics
+Mathematics,Journal of Taibah University for Science,Taylor & Francis Group,1125,4.8,19,https://labweave.co/journals/fields/mathematics
+Mathematics,Frontiers in Applied Mathematics and Statistics,Frontiers,1359,2.7,14,https://labweave.co/journals/fields/mathematics
+Mathematics,Bulletin of Mathematical Sciences,World Scientific Publishing,1500,4.9,13,https://labweave.co/journals/fields/mathematics
+Neuroscience,Journal of Otology,Tsinghua University Press,0,1.1,14,https://labweave.co/journals/fields/neuroscience
+Neuroscience,Basic and Clinical Neuroscience,Iran University of Medical Sciences,0,0.9,6,https://labweave.co/journals/fields/neuroscience
+Neuroscience,Brain Informatics,SpringerOpen,1140,10.3,13,https://labweave.co/journals/fields/neuroscience
+Neuroscience,IEEE Transactions on Neural Systems and Rehabilitation Engineering,IEEE,2160,6.3,26,https://labweave.co/journals/fields/neuroscience
+Neuroscience,Communications Psychology,Nature Portfolio,2190,6.1,27,https://labweave.co/journals/fields/neuroscience
+Neuroscience,Neural Regeneration Research,Wolters Kluwer Medknow Publications,2500,5.6,20,https://labweave.co/journals/fields/neuroscience
+Neuroscience,Bioelectronic Medicine,BMC,2690,8.5,8,https://labweave.co/journals/fields/neuroscience
+Neuroscience,npj Science of Learning,Nature Portfolio,2790,8.1,9,https://labweave.co/journals/fields/neuroscience
+Neuroscience,Molecular Brain,BMC,2890,4.5,7,https://labweave.co/journals/fields/neuroscience
+Physics and Astronomy,SciPost Physics,SciPost,0,6.5,10,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,Ultrafast Science,AAAS (Science),0,6.5,17,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,Journal of High Energy Physics,SpringerOpen,0,5.4,12,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,European Physical Journal C: Particles and Fields,SpringerOpen,0,5.1,12,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,Physics Letters B,Elsevier,0,4.5,15,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,Matter and Radiation at Extremes,AIP Publishing,0,4.1,15,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,The Open Journal of Astrophysics,Maynooth Academic Publishing,0,3.8,11,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,SciPost Physics Core,SciPost,0,3.7,10,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,Nuclear Physics B,Elsevier,0,3.6,12,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,Comptes Rendus. Physique,Académie des sciences,0,2.1,14,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,Acta Polytechnica,CTU Central Library,0,0.9,24,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,Acta Physica Polonica A,"Institute of Physics, Polish Academy of Sciences",0,0.8,15,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,Condensed Matter Physics,Yukhnovskii Institute for Condensed Matter Physics of the National Academy of Sciences of Ukraine,0,0.8,15,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,Revista Brasileira de Ensino de Física,Sociedade Brasileira de Física,0,0.5,16,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,Superconductivity,Elsevier,2100,7,13,https://labweave.co/journals/fields/physics-and-astronomy
+Physics and Astronomy,PhotoniX,SpringerOpen,2317,14.9,13,https://labweave.co/journals/fields/physics-and-astronomy
+Chemistry,ACS Central Science,American Chemical Society,0,9,14,https://labweave.co/journals/fields/chemistry
+Chemistry,CCS Chemistry,Chinese Chemical Society,0,7.7,10,https://labweave.co/journals/fields/chemistry
+Chemistry,Turkish Journal of Chemistry,The Scientific and Technological Research Council of Türkiye (TÜBİTAK),0,5.5,24,https://labweave.co/journals/fields/chemistry
+Chemistry,Beilstein Journal of Organic Chemistry,Beilstein-Institut,0,3.9,17,https://labweave.co/journals/fields/chemistry
+Chemistry,Periodica Polytechnica: Chemical Engineering,Budapest University of Technology,0,2.3,15,https://labweave.co/journals/fields/chemistry
+Chemistry,Comptes Rendus. Chimie,Académie des sciences,0,2,20,https://labweave.co/journals/fields/chemistry
+Chemistry,Journal of the Serbian Chemical Society,Serbian Chemical Society,0,1.2,8,https://labweave.co/journals/fields/chemistry
+Chemistry,Croatica Chemica Acta,Croatian Chemical Society,0,1.1,20,https://labweave.co/journals/fields/chemistry
+Chemistry,Acta Chimica Slovenica,Slovenian Chemical Society,0,1,12,https://labweave.co/journals/fields/chemistry
+Chemistry,CHIMIA,Swiss Chemical Society,0,0.9,8,https://labweave.co/journals/fields/chemistry
+Chemistry,Indian Journal of Chemical Technology,CSIr-National Institute of Science Communication and Policy Research,0,0.6,16,https://labweave.co/journals/fields/chemistry
+Chemistry,ARKIVOC,Arkat USA,0,0.5,14,https://labweave.co/journals/fields/chemistry
+Chemistry,Journal of Pharmaceutical Analysis,Elsevier,1950,6.9,47,https://labweave.co/journals/fields/chemistry
+Chemistry,Green Analytical Chemistry,Elsevier,1990,10.3,11,https://labweave.co/journals/fields/chemistry
+Chemistry,Catalysis Communications,Elsevier,2180,13.7,10,https://labweave.co/journals/fields/chemistry
+Chemistry,Future Journal of Pharmaceutical Sciences,SpringerOpen,2190,6.1,23,https://labweave.co/journals/fields/chemistry
+Chemistry,Talanta Open,Elsevier,2320,7.6,11,https://labweave.co/journals/fields/chemistry
+"Economics, Econometrics and Finance",Journal of Management Science and Engineering,KeAi Communications Co.,0,2.7,21,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Intereconomics,Sciendo,0,2.6,16,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",EconomiA,Emerald Publishing,0,2.1,25,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Asian Development Review,World Scientific Publishing,0,2.1,53,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Buletin Ekonomi Moneter dan Perbankan,Bank Indonesia,0,1.9,16,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Economics and Business Review,Sciendo,0,1.7,23,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",European Journal of Economics and Economic Policies,Edward Elgar Publishing,0,1.3,24,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Scientific Annals of Economics and Business,Editura Universităţii „Alexandru Ioan Cuza” din Iaşi / Alexandru Ioan Cuza University of Iasi Publishing house,0,1.3,10,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Panoeconomicus,Economists' Association of Vojvodina,0,0.9,40,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Brazilian Journal of Political Economy,Centro de Economia Política,0,0.7,21,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Economia e Sociedade,"Instituto de Economia da Universidade Estadual de Campinas, Publicações, Revista Economia e Sociedade",0,0.6,25,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Nova Economia,Universidade Federal de Minas Gerais,0,0.2,53,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Quantitative Economics,Econometric Society,1000,4.5,52,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Borsa Istanbul Review,Elsevier,1500,6.5,31,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Financial Innovation,SpringerOpen,1750,10.3,5,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Regional Science Policy & Practice,Elsevier,1750,4.3,40,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",Innovation and Green Development,Elsevier,1900,18.1,35,https://labweave.co/journals/fields/economics-econometrics-and-finance
+"Economics, Econometrics and Finance",International Review of Economics & Finance,Elsevier,2080,7.9,21,https://labweave.co/journals/fields/economics-econometrics-and-finance
+Dentistry,Restorative Dentistry & Endodontics,Korean Academy of Conservative Dentistry,0,4.9,12,https://labweave.co/journals/fields/dentistry
+Dentistry,Journal of Applied Oral Science,Faculdade De Odontologia De Bauru - USP,0,2.8,16,https://labweave.co/journals/fields/dentistry
+Dentistry,The Angle Orthodontist,E.H Angle Education and Research Foundation,0,2.7,45,https://labweave.co/journals/fields/dentistry
+Dentistry,"Journal of Dental Research, Dental Clinics, Dental Prospects",Tabriz University of Medical Sciences,0,1.8,25,https://labweave.co/journals/fields/dentistry
+Dentistry,The Journal of Indian Prosthodontic Society,Wolters Kluwer Medknow Publications,0,1.7,18,https://labweave.co/journals/fields/dentistry
+Dentistry,Australasian Orthodontic Journal,Sciendo,0,1.7,8,https://labweave.co/journals/fields/dentistry
+Dentistry,Dental Press Journal of Orthodontics,Dental Press Editora,0,1.6,27,https://labweave.co/journals/fields/dentistry
+Dentistry,Acta Stomatologica Croatica,University of Zagreb. School of Dental Medicine,0,1.3,12,https://labweave.co/journals/fields/dentistry
+Dentistry,Journal of Indian Society of Periodontology,Wolters Kluwer Medknow Publications,0,0.8,20,https://labweave.co/journals/fields/dentistry
+Dentistry,Journal of the California Dental Association,Taylor & Francis Group,0,0.6,18,https://labweave.co/journals/fields/dentistry
+Dentistry,Bangladesh Journal of Medical Science,Ibn Sina Trust,0,0.4,24,https://labweave.co/journals/fields/dentistry
+Dentistry,Dental and Medical Problems,Wroclaw Medical University,1711,3.6,70,https://labweave.co/journals/fields/dentistry
