@@ -81,3 +81,10 @@ A price that looks wrong is worth an issue here.
 Labweave. *What it really costs to publish in a journal* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25615972](https://doi.org/10.5281/zenodo.25615972)
 
 Contains information from OpenAPC, which is made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/). This dataset is under the same license: use it, share it and build on it, name OpenAPC and Labweave, and keep a database you make from it open too. DOAJ's journal data and OpenAlex are in the public domain (CC0). Labweave is not connected to any of them, nor to a publisher.
+
+## Related Labweave open data and registries
+
+- [Compare labs across 44 experiments (pricing, turnaround, accepted samples)](https://labweave.co/labs/compare)
+- [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
+- [ELIXIR bio.tools Lab Comparator (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
+- [FAIRsharing open database record (9566)](https://fairsharing.org/9566)
